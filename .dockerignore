@@ -1,0 +1,11 @@
+.git
+.gitignore
+.vscode
+.idea
+bin
+build
+*.out
+*.exe
+node_modules
+*.log
+coverage
